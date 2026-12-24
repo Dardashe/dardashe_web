@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<script>
+  const p = window.location.pathname;
+  if (p === "" || p === "/" || p === "/index.html") {
+    window.location.replace("/beta-access");
+  }
+</script>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; block-all-mixed-content">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>דרדשה - לימוד ערבית מדוברת</title>
+  <link rel="stylesheet" href="/theme.css?v=20261202" />
+  <style>
+    .card { max-width: 960px; }
+
+    .brand-header { margin-bottom: 24px; }
+    .brand-header img { height: clamp(140px, 24vw, 240px); }
+    h1 { font-size: clamp(28px, 4.6vw, 44px); line-height: 1.15; }
+
+    .hero {
+      display: grid;
+      gap: 22px;
+      margin-top: 22px;
+    }
+
+    .store-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+    }
+
+    /* Same colors as the app's primary Button. */
+    .store-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 22px;
+      border-radius: var(--radius-md);
+      background: hsl(var(--color-action-primary));
+      color: hsl(var(--action-primary-fg));
+      box-shadow: var(--shadow-surface);
+      user-select: none;
+      cursor: default; /* UI only */
+      transition: transform 0.15s ease;
+    }
+    .store-badge:hover { transform: translateY(-1px); }
+    .store-badge:active { transform: translateY(0); }
+
+    .icon {
+      width: 26px;
+      height: 26px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 26px;
+    }
+
+    .badge-text { display: grid; line-height: 1.05; }
+    .badge-eyebrow { font-size: 12px; opacity: 0.9; }
+    .badge-title { font-size: 18px; font-weight: 800; letter-spacing: 0.005em; }
+
+    @media (max-width: 520px) {
+      .store-badge { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <main class="card" role="main">
+      <header class="brand-header">
+        <img src="/app_logo.png" alt="לוגו דרדשה" />
+        <h1>דרדשה - אפליקציה ללימוד ערבית מדוברת</h1>
+      </header>
+
+      <section class="hero" aria-label="הורדות לאפליקציה">
+        <div class="store-badges">
+          <div class="store-badge" aria-label="App Store">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+                <path d="M16.365 1.43c0 1.14-.456 2.215-1.203 3.02-.77.83-1.978 1.47-3.085 1.384-.137-1.09.48-2.247 1.227-3.05C14.07 1.88 15.31 1.2 16.365 1.43zM20.5 17.08c-.57 1.31-1.255 2.6-2.26 3.97-1.06 1.44-2.13 2.88-3.86 2.91-1.7.03-2.246-.94-4.18-.94-1.935 0-2.52.91-4.2.97-1.71.06-3.005-1.55-4.07-2.99C.97 19.63-.19 16.16.7 13.28c.5-1.62 1.56-3.07 2.9-3.91 1.29-.81 2.97-.96 4.58-.63.53.11 1.08.3 1.62.3.52 0 1.06-.18 1.62-.3 1.58-.33 3.18-.18 4.46.61.66.41 1.17.92 1.58 1.53-1.86 1.11-2.78 3.49-2.1 5.62.62 1.95 2.28 3.3 4.02 3.56z"/>
+              </svg>
+            </span>
+            <span class="badge-text">
+              <span class="badge-eyebrow">זמין בקרוב</span>
+              <span class="badge-title">App Store</span>
+            </span>
+          </div>
+
+          <div class="store-badge" aria-label="Google Play">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+                <path d="M3.5 4.8c0-.9.98-1.46 1.76-.98l13.3 7.7c.8.46.8 1.6 0 2.06L5.26 21.3c-.78.46-1.76-.09-1.76-.98V4.8z"/>
+              </svg>
+            </span>
+            <span class="badge-text">
+              <span class="badge-eyebrow">זמין בקרוב</span>
+              <span class="badge-title">Google Play</span>
+            </span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

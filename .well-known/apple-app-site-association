@@ -1,0 +1,25 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "HTA4SNFU2L.com.dardashe.mobile",
+        "paths": [
+          "/auth/*",
+          "/login",
+          "/signup-confirmed",
+          "/reset-password/*"
+        ]
+      },
+      {
+        "appID": "HTA4SNFU2L.com.dardashe.mobile.dev",
+        "paths": [
+          "/auth/*",
+          "/login",
+          "/signup-confirmed",
+          "/reset-password/*"
+        ]
+      }
+    ]
+  }
+}
